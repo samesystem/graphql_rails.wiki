@@ -1,6 +1,6 @@
 Welcome to the graphql_rails wiki!
 
-* [Getting started](getting_started)
+* [Getting started](Getting started)
 * [Routes](routes)
 * [Models](models)
 * [Controllers](controllers)
