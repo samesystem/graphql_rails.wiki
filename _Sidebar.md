@@ -1,3 +1,5 @@
+* [Getting started](Getting%20started)
+  * [Installation](Getting%20started#installation)
 * [routes](routes)
   * [resources](routes#resources)
     * [only and except option](routes#only-and-except-option)
