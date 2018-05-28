@@ -1,0 +1,5 @@
+* [resources](routes#resources)
+  * [only and except option](routes#only-and-except-option)
+  * [custom actions](routes#custom-actions)
+* [query and mutation](routes#query-and-mutation)
+* [scope](routes#scope)
