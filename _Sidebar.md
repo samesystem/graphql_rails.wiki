@@ -1,7 +1,7 @@
 * [Getting started](Getting%20started)
   * [Installation](Getting%20started#installation)
   * [Usage](Getting%20started#usage)
-* [routes](routes)
+* [Routes](routes)
   * [resources](routes#resources)
     * [only and except option](routes#only-and-except-option)
     * [custom actions](routes#custom-actions)
