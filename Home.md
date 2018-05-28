@@ -4,3 +4,4 @@ Welcome to the graphql_rails wiki!
 * [Routes](routes)
 * [Models](models)
 * [Controllers](controllers)
+* [Writting tests](testing)
