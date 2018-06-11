@@ -45,9 +45,9 @@ class User
   graphql do |c|
     c.attribute :shop_id # ID type
     c.attribute :full_name # String type
-    c.admin? # Boolean type
-    c.level, type: 'integer'
-    c.money, type: 'float'
+    c.attribute :admin? # Boolean type
+    c.attribute :level, type: 'integer'
+    c.attribute :money, type: 'float'
   end
 end
 ```
