@@ -54,6 +54,36 @@ end
 
 #### `property`
 
+By default graphql attribute names are expected to be same as model methods/attributes, but if you want to use different name on grapqhl side, you can use `propery` option:
+
+```
+class User
+  include GraphqlRails::Model
+
+  graphql do |c|
+    c.attribute :shop_id, property: :department_id
+  end
+
+  def department_id
+    456
+  end
+end
+```
+
+#### `description`
+
+You can also describe each attribute and make graphql documentation even more readable. To do so, add `description` option:
+
+```
+class User
+  include GraphqlRails::Model
+
+  graphql do |c|
+    c.attribute :shop_id, description: 'references to shop'
+  end
+end
+```
+
 ### `name`
 
 By default grapqhl type name will be same as model name, but you can change it via `name` method
