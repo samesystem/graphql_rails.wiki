@@ -17,13 +17,40 @@ end
 
 This method must be called inside your model body. `grapqhl` is used for making your model convertible to graphql type.
 
-
-
 ### `attribute`
 
-### `graphql_type`
+Most commonly you will use `attribute` to make your model methods and attributes visible via graphql endpoint.
 
 #### `type`
+
+Some types can be determined by attribute name, so you can skip this attribute:
+
+* attributes which ends with name `*_id` has `ID` type
+* attributes which ends with `?` has `Boolean` type
+* all other attributes without type are considered to be `String`
+
+available types are:
+
+* ID: `'id'`
+* String: `'string'`, `'str'`, `'text'`
+* Boolean: `'bool'`, `'boolean'`
+* Float: `'float'`, `'double'`, `'decimal'`
+
+usage example:
+
+```
+class User
+  include GraphqlRails::Model
+
+  graphql do |c|
+    c.attribute :shop_id # ID type
+    c.attribute :full_name # String type
+    c.admin? # Boolean type
+    c.level, type: 'integer'
+    c.money, type: 'float'
+  end
+end
+```
 
 #### `property`
 
@@ -54,3 +81,12 @@ class User
   end
 end
 ```
+
+### `graphql_type`
+
+Sometimes it's handy to get raw graphql type. To do so you can call:
+
+```
+YourModel.graphql.grapqhl_type
+```
+
