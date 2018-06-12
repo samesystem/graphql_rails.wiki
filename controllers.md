@@ -47,6 +47,35 @@ class UsersController < GraphqlRails::Controller
 end
 ```
 
+## `paginated`
+
+You can mark collection action as `paginated`. In this case controller will return relay connection type and it will be possible to return only partial results. No need to do anything on controller side (you should always return full list of items)
+
+```ruby
+class UsersController < GraphqlRails::Controller
+  action(:index).paginated
+
+  def index
+    User.all
+  end
+end
+```
+
+### `max_page_size`
+
+Allows to specify max items count per request
+
+```ruby
+class UsersController < GraphqlRails::Controller
+  action(:index).paginated(max_page_size: 10) # add max items limit
+
+  def index
+    User.all # it will render 10 users even you have more
+  end
+end
+```
+
+
 ## `returns`
 
 By default return type is determined by controller name. When you want to return some custom object, you can specify that with `returns` method:
