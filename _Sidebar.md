@@ -22,4 +22,5 @@
     * [permit](controllers#permit)
     * [can_return_nil](controllers#can_return_nil)
     * [returns](controllers#returns)
+    * [paginated](controllers#paginated)
     * [describe](controllers#describe)
