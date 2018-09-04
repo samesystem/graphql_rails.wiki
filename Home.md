@@ -1,7 +1,1 @@
-Welcome to the graphql_rails wiki!
-
-* [Getting started](Getting%20started)
-* [Routes](routes)
-* [Models](models)
-* [Controllers](controllers)
-* [Testing](testing)
+See https://samesystem.github.io/graphql_rails or https://github.com/samesystem/graphql_rails/tree/master/docs for more information
